@@ -1,16 +1,24 @@
+
 <!DOCTYPE html>
-<html>
-
+<html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Ajedrez</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
+    <div class="game-container">
+        <h1>Juego de Ajedrez</h1>
+        <div class="game-info">
+            <div class="turn-indicator">
+                Turno: <span id="current-player">Blancas</span>
+            </div>
+            <button id="reset-btn">Nueva Partida</button>
+        </div>
+        <div class="chess-board" id="chess-board"></div>
+        <div class="game-status" id="game-status"></div>
+    </div>
+    <script src="script.js"></script>
 </body>
-
 </html>
